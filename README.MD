@@ -4,12 +4,12 @@ This project is a simple React counter application built for the AD312 assignmen
 
 ## 🚀 Features
 
-### ✔ Increment Button
+✔ Increment Button
 Increases the count by **+1** using a standard state update:
 ```jsx
 setCount(count + 1);
 
-Delay Button
+✔ Delay Button
 Waits 1 second, then increments the count:
 
 setTimeout(() => setCount(count + 1), 1000);
